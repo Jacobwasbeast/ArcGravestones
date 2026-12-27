@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "arcgravestones",
+  "name": "ArcGravestones",
+  "version": "0.1.0",
+  "description": "A gravestone keeps your things safe when you die.",
+  "license": "GPL-3.0-or-later",
+  "assembly": "ArcGravestones.dll",
+  "entrypoints": {
+    "main": [
+      "ArcGravestones.Gravestones"
+    ],
+    "client": [
+      "ArcGravestones.GravestonesClient"
+    ]
+  },
+  "depends": {
+    "arcloader": ">=0.14.0",
+    "arc-api": ">=0.69.0"
+  }
+}

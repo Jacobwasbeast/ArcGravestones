@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:end_stones",
+      "required": false
+    },
+    "minecraft:purpur_block",
+    "minecraft:purpur_pillar",
+    "minecraft:end_stone_bricks",
+    "minecraft:chorus_plant"
+  ]
+}

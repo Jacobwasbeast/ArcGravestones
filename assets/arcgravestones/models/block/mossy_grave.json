@@ -1,0 +1,9 @@
+{
+  "parent": "arcgravestones:block/grave",
+  "textures": {
+    "stone": "minecraft:block/mossy_cobblestone",
+    "trim": "minecraft:block/mossy_stone_bricks",
+    "base": "minecraft:block/mossy_stone_bricks",
+    "soil": "minecraft:block/podzol_top"
+  }
+}

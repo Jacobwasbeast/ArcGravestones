@@ -1,0 +1,9 @@
+{
+  "parent": "arcgravestones:block/grave",
+  "textures": {
+    "stone": "minecraft:block/stone",
+    "trim": "minecraft:block/smooth_stone",
+    "base": "minecraft:block/stone_bricks",
+    "soil": "minecraft:block/coarse_dirt"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "arcgravestones:block/sandstone_grave"
+    },
+    "facing=east": {
+      "model": "arcgravestones:block/sandstone_grave",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "arcgravestones:block/sandstone_grave",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "arcgravestones:block/sandstone_grave",
+      "y": 270
+    }
+  }
+}

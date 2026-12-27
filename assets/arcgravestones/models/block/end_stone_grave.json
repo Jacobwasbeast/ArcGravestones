@@ -1,0 +1,9 @@
+{
+  "parent": "arcgravestones:block/grave",
+  "textures": {
+    "stone": "minecraft:block/end_stone",
+    "trim": "minecraft:block/purpur_pillar",
+    "base": "minecraft:block/end_stone_bricks",
+    "soil": "minecraft:block/end_stone"
+  }
+}

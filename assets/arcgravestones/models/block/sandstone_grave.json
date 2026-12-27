@@ -1,0 +1,9 @@
+{
+  "parent": "arcgravestones:block/grave",
+  "textures": {
+    "stone": "minecraft:block/sandstone_top",
+    "trim": "minecraft:block/cut_sandstone",
+    "base": "minecraft:block/chiseled_sandstone",
+    "soil": "minecraft:block/sand"
+  }
+}
