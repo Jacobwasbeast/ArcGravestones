@@ -44,6 +44,7 @@ public sealed class Gravestones : IModInitializer
             LastGround.Follow(server);
             GraveDigger.RestoreDisplaced();
         });
+        ServerPlayerEvents.BeforeInventoryDrop.Register(GraveDigger.Bury);
         ServerPlayerEvents.AfterRespawn.Register((oldPlayer, newPlayer, alive) => GraveNotes.TellPlace(newPlayer));
         ServerLifecycleEvents.ServerStopping.Register(server =>
         {

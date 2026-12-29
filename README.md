@@ -26,7 +26,7 @@ The host and moderators also get **World Options**. They are game rules, saved w
 
 ## Building
 
-Needs ArcLoader 0.14 and Arc API 0.69 or later, in `../../ArcLoader` and `../../ArcLoaderAPI`.
+Needs ArcLoader 0.14 and Arc API 0.71 or later, in `../../ArcLoader` and `../../ArcLoaderAPI`.
 
 ```sh
 dotnet build -c Release
