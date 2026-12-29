@@ -20,12 +20,12 @@ internal sealed class DeathCause
     internal static DeathCause Of(ServerPlayer player)
     {
         ClientboundChatPacket message = player.GetCombatTracker().GetDeathMessagePacket();
-        return new DeathCause
-        {
-            _kind = KindOf(message.Message),
-            _killer = message.Ints.Count > 0 ? message.Ints[0] : 0,
-            _killerName = message.Strings.Count > 1 ? message.Strings[1] : ""
-        };
+        var cause = new DeathCause { _kind = KindOf(message.Message) };
+        if (message.Ints.Count == 0)
+            return cause;
+        cause._killer = message.Ints[0];
+        cause._killerName = message.Strings.Count > 1 ? message.Strings[1] : "";
+        return cause;
     }
 
     internal static DeathCause Load(CompoundTag tag)
@@ -88,10 +88,7 @@ internal sealed class DeathCause
             case ChatPacketMessage.DeathSweetBerryBushEscaping:
                 return "pricked";
             case ChatPacketMessage.DeathFall:
-            case ChatPacketMessage.DeathFellLadder:
-            case ChatPacketMessage.DeathFellVines:
-            case ChatPacketMessage.DeathFellWater:
-            case ChatPacketMessage.DeathFellHigh:
+            case ChatPacketMessage.DeathFell:
             case ChatPacketMessage.DeathFellDoomed:
             case ChatPacketMessage.DeathFellDoomedBy:
             case ChatPacketMessage.DeathFellDoomedByItem:

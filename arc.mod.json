@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "arcgravestones",
   "name": "ArcGravestones",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A gravestone keeps your things safe when you die.",
   "license": "GPL-3.0-or-later",
   "assembly": "ArcGravestones.dll",
